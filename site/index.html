@@ -1,73 +1,103 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="color-scheme" content="light dark">
-<title>Franz Schkommodau, Systemintegration in Dresden</title>
-<meta name="description" content="Fachinformatiker für Systemintegration in Umschulung am BfW Dresden. Linux, Netzwerk, Virtualisierung und interne PKI. Sucht ein Praktikum mit Perspektive auf Übernahme.">
-<link rel="canonical" href="https://franzctl.github.io/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Franz Schkommodau – Systemintegration in Dresden</title>
+  <meta name="description" content="Umschüler Fachinformatiker für Systemintegration am BfW Dresden: Linux, Netzwerk, Virtualisierung und interne PKI. Sucht ab Juni 2027 ein Praktikum mit Übernahmeperspektive im Raum Dresden.">
+  <link rel="canonical" href="https://franzctl.github.io/">
+  <meta property="og:title" content="Franz Schkommodau – Systemintegration in Dresden">
+  <meta property="og:description" content="Linux-Infrastruktur bauen, härten, betreiben und automatisieren. Praktikum ab Juni 2027 im Raum Dresden gesucht.">
+  <meta property="og:url" content="https://franzctl.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="https://franzctl.github.io/foto.webp">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-<header class="kopf seite">
-  <img class="foto" src="foto.webp" alt="Franz Schkommodau" width="240" height="240">
-  <h1><span>Franz</span> <span>Schkommodau</span></h1>
-  <p class="rolle">Fachinformatiker für Systemintegration in Umschulung am BfW Dresden, Abschluss Januar 2028</p>
-  <p class="einleitung">Linux, Netzwerk und Virtualisierung sind mein Fundament, Automatisierung ist mein Hebel, defensive Security meine Haltung.</p>
-  <p class="gesucht">Ich suche ein Praktikum mit Perspektive auf Übernahme im Raum Dresden, in Systemintegration, IT-Betrieb oder Infrastruktur.</p>
-  <p class="verweise"><a href="https://github.com/franzctl">Meine Projekte auf GitHub</a></p>
-</header>
-
-<main class="seite">
-
-  <section class="abschnitt" aria-labelledby="lernfirma">
-    <h2 id="lernfirma">Im Team betreut</h2>
-    <div class="lernfirma">
-      <p>In der Lernfirma des BfW, einem simulierten Unternehmen, betreue ich mit meinem Team die Infrastruktur. Daran habe ich mitgearbeitet:</p>
-      <ul>
-        <li>Umzug des Fileservers von einer schweren TrueNAS-VM auf einen schlanken Samba-Container, Rechte über POSIX-ACLs, produktiv seit August 2026</li>
-        <li>VPN-Anbindung eines zweiten Raums mit WireGuard</li>
-        <li>Fehlersuche bei fehlschlagenden Backups, von der Ursache bis zur dauerhaften Lösung</li>
-        <li>Automatisches, geordnetes Herunterfahren der Server per Cronjob</li>
-        <li>Wiki mit BookStack in Docker, damit neue Teilnehmende Antworten selbst finden</li>
-      </ul>
+  <header class="kopf">
+    <img class="foto" src="foto.webp" alt="Bewerbungsfoto von Franz Schkommodau" width="160" height="160">
+    <div>
+      <h1>Franz Schkommodau</h1>
+      <p class="rolle">Umschüler Fachinformatiker für Systemintegration · BfW Dresden · Abschluss Januar 2028</p>
+      <p class="leitsatz">Ich baue, härte und betreibe Linux-Infrastruktur und automatisiere, was sich wiederholt.</p>
+      <p><strong>Ich suche:</strong> ein Praktikum ab Juni 2027 im Raum Dresden mit Übernahmeperspektive, in Systemadministration und Infrastruktur, langfristig Richtung DevOps und defensive Security.</p>
+      <nav class="knoepfe" aria-label="Profile">
+        <a class="knopf" href="https://github.com/franzctl">GitHub</a>
+        <a class="knopf" href="https://www.linkedin.com/in/franz-schkommodau">LinkedIn</a>
+        <a class="knopf" href="#kontakt">Kontakt</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <section class="abschnitt" aria-labelledby="projekte">
-    <h2 id="projekte">Projekte</h2>
-    <ul class="projekte">
-      <!-- PROJEKTE:START -->
-      <li><p>Die Projektliste entsteht beim Ausrollen automatisch aus meinen Repos auf <a href="https://github.com/franzctl">GitHub</a>.</p></li>
-      <!-- PROJEKTE:ENDE -->
-    </ul>
-  </section>
+  <main id="inhalt">
+    <section>
+      <h2>Ausgewählte Projekte</h2>
 
-  <section class="abschnitt" aria-labelledby="werkzeuge">
-    <h2 id="werkzeuge">Werkzeuge</h2>
-    <dl class="werkzeuge">
-      <div><dt>Systeme</dt><dd>Debian, Fedora, Proxmox VE, Proxmox Backup Server, LXC, Docker</dd></div>
-      <div><dt>Netzwerk</dt><dd>OPNsense, WireGuard, OpenWrt, VLANs, Subnetting</dd></div>
-      <div><dt>Sicherheit</dt><dd>step-ca, TLS, EAP-TLS, RADIUS</dd></div>
-      <div><dt>Dienste</dt><dd>Samba, BookStack, Traefik</dd></div>
-      <div><dt>Code</dt><dd>Bash, Python, Java, Android, Git</dd></div>
-      <div><dt>Als Nächstes</dt><dd>eigenes Homelab auf Proxmox, Ansible, Kotlin</dd></div>
-    </dl>
-  </section>
+      <article class="projekt">
+        <h3><a href="https://github.com/franzctl/zertifikatsserver-pki">Interne PKI mit step-ca</a></h3>
+        <p>Konzept und Testaufbau eines Zertifikatsservers für die Lernfirma: step-ca, Traefik und mTLS, EAP-TLS-Demo über RADIUS. Mit Nutzwertanalyse, Tests und Lessons Learned, dokumentiert nach IHK-Vorgaben.</p>
+        <p class="tags">step-ca · Traefik · mTLS · RADIUS · FISI-Projektarbeit</p>
+      </article>
 
-</main>
+      <article class="projekt">
+        <h3><a href="https://github.com/franzctl/matebook-e-2022-kernel">Linux auf dem Huawei MateBook E 2022</a></h3>
+        <p>Schwarzer Bildschirm unter neueren Kerneln: Fehler im Intel-Grafiktreiber eingegrenzt, Kernel 6.1.4 als RPM gebaut und den Build per GitHub Actions reproduzierbar gemacht.</p>
+        <p class="tags">Fedora · Kernel-Build · i915 · RPM · GitHub Actions</p>
+      </article>
 
-<footer class="seite">
-  <div class="fuss">
-    <p>Diese Seite liegt als Quelltext auf <a href="https://github.com/franzctl/franzctl.github.io">GitHub</a> und wird bei jedem Push und einmal täglich automatisch geprüft und ausgerollt. Die Projektliste kommt dabei direkt aus meinen Repos. Stand: __STAND__, Commit <a href="https://github.com/franzctl/franzctl.github.io/commit/__COMMIT__">__COMMIT_KURZ__</a>.</p>
-    <p>Keine Cookies, kein Tracking, keine Anfragen an Dritte.</p>
-  </div>
-</footer>
+      <article class="projekt">
+        <h3><a href="https://github.com/franzctl/it-rechner">IT-Rechner</a></h3>
+        <p>Mein erstes Programmierprojekt: Desktop- und Android-Werkzeug für Subnetting, Umrechnungen und ein Nachschlagewerk zu Adressen, Ports und VLANs. Mit JUnit-Tests und automatischen Releases.</p>
+        <p class="tags">Java · Android · JUnit · CI/CD</p>
+      </article>
+    </section>
 
+    <section>
+      <h2>Praxis in der Lernfirma</h2>
+      <p>Im Team betreue ich die Infrastruktur der simulierten Lernfirma am BfW Dresden:</p>
+      <ul>
+        <li>Fileserver von einer TrueNAS-VM auf einen Samba-Container mit POSIX-ACLs migriert, produktiv seit August 2026</li>
+        <li>Zweiten Raum per WireGuard an die OPNsense-Firewall angebunden</li>
+        <li>Fehlschlagende Backups im Proxmox-Cluster analysiert und dauerhaft behoben</li>
+        <li>Geordnetes automatisches Herunterfahren der Server per Cronjob</li>
+        <li>BookStack-Wiki in Docker aufgebaut, damit Teilnehmende Antworten selbst finden</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Aktuell in Arbeit</h2>
+      <ul>
+        <li><strong>Homelab als Code:</strong> Debian, Docker und Ansible (SSH-Härtung, Firewall), danach Monitoring</li>
+        <li><strong>IK-Rechner:</strong> Rechner für Industriekaufleute mit gemeinsamem Kern für Desktop und Android</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Werkzeuge</h2>
+      <dl class="werkzeuge">
+        <dt>Systeme</dt><dd>Debian, Fedora, Proxmox VE, Proxmox Backup Server, LXC, Docker</dd>
+        <dt>Netzwerk</dt><dd>OPNsense, WireGuard, OpenWrt, VLANs, Subnetting</dd>
+        <dt>Sicherheit</dt><dd>step-ca, TLS, EAP-TLS, RADIUS</dd>
+        <dt>Dienste</dt><dd>Samba, BookStack, Traefik</dd>
+        <dt>Code</dt><dd>Bash, Python, Java, Android, Git, GitHub Actions</dd>
+      </dl>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <p>Am schnellsten erreichen Sie mich über <a href="https://www.linkedin.com/in/franz-schkommodau">LinkedIn</a>.</p>
+      <!-- Bewerbungs-E-Mail hier eintragen, sobald vorhanden:
+      <p>E-Mail: <a href="mailto:ADRESSE">ADRESSE</a></p>
+      -->
+    </section>
+  </main>
+
+  <footer>
+    <p>Quelltext auf <a href="https://github.com/franzctl/franzctl.github.io">GitHub</a>, bei jedem Push automatisch geprüft und ausgerollt. Stand: 30.11.2026</p>
+    <p>Keine Cookies, kein Tracking, keine Schriften oder Skripte von Dritten. · <a href="datenschutz.html">Datenschutz</a></p>
+  </footer>
 </body>
 </html>
