@@ -12,78 +12,96 @@
   <meta property="og:url" content="https://franzctl.github.io/">
   <meta property="og:type" content="profile">
   <meta property="og:image" content="https://franzctl.github.io/foto.webp">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
   <header class="kopf">
-    <img class="foto" src="foto.webp" alt="Bewerbungsfoto von Franz Schkommodau" width="160" height="160">
-    <div>
+    <img class="foto" src="foto.webp" alt="Bewerbungsfoto von Franz Schkommodau" width="400" height="400">
+    <div class="kopf-text">
       <h1>Franz Schkommodau</h1>
-      <p class="rolle">Umschüler Fachinformatiker für Systemintegration · BfW Dresden · Abschluss Januar 2028</p>
       <p class="leitsatz">Ich baue, härte und betreibe Linux-Infrastruktur und automatisiere, was sich wiederholt.</p>
-      <p><strong>Ich suche:</strong> ein Praktikum ab Juni 2027 im Raum Dresden mit Übernahmeperspektive, in Systemadministration und Infrastruktur, langfristig Richtung DevOps und defensive Security.</p>
-      <nav class="knoepfe" aria-label="Profile">
-        <a class="knopf" href="https://github.com/franzctl">GitHub</a>
-        <a class="knopf" href="https://www.linkedin.com/in/franz-schkommodau">LinkedIn</a>
-        <a class="knopf" href="#kontakt">Kontakt</a>
+
+      <dl class="datenblatt">
+        <div><dt>Ausbildung</dt><dd>Fachinformatiker für Systemintegration (Umschulung), BfW Dresden</dd></div>
+        <div><dt>Abschluss</dt><dd>Januar 2028</dd></div>
+        <div><dt>Gesucht</dt><dd>Praktikum ab Juni 2027 mit Übernahmeperspektive</dd></div>
+        <div><dt>Richtung</dt><dd>Systemadministration und Infrastruktur, langfristig DevOps und defensive Security</dd></div>
+        <div><dt>Region</dt><dd>Dresden und Umgebung</dd></div>
+      </dl>
+
+      <nav class="wege" aria-label="Profile und Kontakt">
+        <a class="weg weg-haupt" href="#kontakt">Kontakt aufnehmen</a>
+        <a class="weg" href="https://github.com/franzctl">GitHub</a>
+        <a class="weg" href="https://www.linkedin.com/in/franz-schkommodau">LinkedIn</a>
       </nav>
     </div>
   </header>
 
   <main id="inhalt">
-    <section>
-      <h2>Ausgewählte Projekte</h2>
-      <ul class="projekte">
+    <section class="abschnitt" aria-labelledby="t-projekte">
+      <h2 id="t-projekte">Projekte</h2>
+      <div class="inhalt">
+        <ul class="projekte">
       <!-- PROJEKTE:START -->
       <!-- PROJEKTE:ENDE -->
-      </ul>
+        </ul>
+      </div>
     </section>
 
-    <section>
-      <h2>Praxis in der Lernfirma</h2>
-      <p>Im Team betreue ich die Infrastruktur der simulierten Lernfirma am BfW Dresden:</p>
-      <ul>
-        <li>Fileserver von einer TrueNAS-VM auf einen Samba-Container mit POSIX-ACLs migriert, produktiv seit August 2026</li>
-        <li>Zweiten Raum per WireGuard an die OPNsense-Firewall angebunden</li>
-        <li>Fehlschlagende Backups im Proxmox-Cluster analysiert und dauerhaft behoben</li>
-        <li>Geordnetes automatisches Herunterfahren der Server per Cronjob</li>
-        <li>BookStack-Wiki in Docker aufgebaut, damit Teilnehmende Antworten selbst finden</li>
-      </ul>
+    <section class="abschnitt" aria-labelledby="t-praxis">
+      <h2 id="t-praxis">Praxis in der Lernfirma</h2>
+      <div class="inhalt">
+        <p class="einleitung">Im Team betreue ich die Infrastruktur der simulierten Lernfirma am BfW Dresden.</p>
+        <ul class="liste">
+          <li>Fileserver von einer TrueNAS-VM auf einen Samba-Container mit POSIX-ACLs migriert, produktiv seit August 2026</li>
+          <li>Zweiten Raum per WireGuard an die OPNsense-Firewall angebunden</li>
+          <li>Fehlschlagende Backups im Proxmox-Cluster analysiert und dauerhaft behoben</li>
+          <li>Geordnetes automatisches Herunterfahren der Server per Cronjob</li>
+          <li>BookStack-Wiki in Docker aufgebaut, damit Teilnehmende Antworten selbst finden</li>
+        </ul>
+      </div>
     </section>
 
-    <section>
-      <h2>Aktuell in Arbeit</h2>
-      <ul>
-        <li><strong>Homelab als Code:</strong> Debian, Docker und Ansible (SSH-Härtung, Firewall), danach Monitoring</li>
-        <li><strong>IK-Rechner:</strong> Rechner für Industriekaufleute mit gemeinsamem Kern für Desktop und Android</li>
-      </ul>
+    <section class="abschnitt" aria-labelledby="t-aktuell">
+      <h2 id="t-aktuell">Aktuell in Arbeit</h2>
+      <div class="inhalt">
+        <ul class="liste">
+          <li><strong>Homelab als Code:</strong> Debian, Docker und Ansible für SSH-Härtung und Firewall, danach Monitoring</li>
+          <li><strong>IK-Rechner:</strong> Rechner für Industriekaufleute mit gemeinsamem Kern für Desktop und Android</li>
+        </ul>
+      </div>
     </section>
 
-    <section>
-      <h2>Werkzeuge</h2>
-      <dl class="werkzeuge">
-        <dt>Systeme</dt><dd>Debian, Fedora, Proxmox VE, Proxmox Backup Server, LXC, Docker</dd>
-        <dt>Netzwerk</dt><dd>OPNsense, WireGuard, OpenWrt, VLANs, Subnetting</dd>
-        <dt>Sicherheit</dt><dd>step-ca, TLS, EAP-TLS, RADIUS</dd>
-        <dt>Dienste</dt><dd>Samba, BookStack, Traefik</dd>
-        <dt>Code</dt><dd>Bash, Python, Java, Android, Git, GitHub Actions</dd>
-      </dl>
+    <section class="abschnitt" aria-labelledby="t-werkzeuge">
+      <h2 id="t-werkzeuge">Werkzeuge</h2>
+      <div class="inhalt">
+        <dl class="werkzeuge">
+          <div><dt>Systeme</dt><dd>Debian, Fedora, Proxmox VE, Proxmox Backup Server, LXC, Docker</dd></div>
+          <div><dt>Netzwerk</dt><dd>OPNsense, WireGuard, OpenWrt, VLANs, Subnetting</dd></div>
+          <div><dt>Sicherheit</dt><dd>step-ca, TLS, EAP-TLS, RADIUS</dd></div>
+          <div><dt>Dienste</dt><dd>Samba, BookStack, Traefik</dd></div>
+          <div><dt>Code</dt><dd>Bash, Python, Java, Android, Git, GitHub Actions</dd></div>
+        </dl>
+      </div>
     </section>
 
-    <section id="kontakt">
-      <h2>Kontakt</h2>
-      <p>Am schnellsten erreichen Sie mich über <a href="https://www.linkedin.com/in/franz-schkommodau">LinkedIn</a>.</p>
-      <!-- Bewerbungs-E-Mail hier eintragen, sobald vorhanden:
-      <p>E-Mail: <a href="mailto:ADRESSE">ADRESSE</a></p>
-      -->
+    <section class="abschnitt" id="kontakt" aria-labelledby="t-kontakt">
+      <h2 id="t-kontakt">Kontakt</h2>
+      <div class="inhalt">
+        <p>Am schnellsten erreichen Sie mich über <a href="https://www.linkedin.com/in/franz-schkommodau">LinkedIn</a>. Meine Arbeiten liegen offen auf <a href="https://github.com/franzctl">GitHub</a>.</p>
+        <!-- Bewerbungs-E-Mail hier eintragen, sobald vorhanden:
+        <p>E-Mail: <a href="mailto:ADRESSE">ADRESSE</a></p>
+        -->
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>Quelltext auf <a href="https://github.com/franzctl/franzctl.github.io">GitHub</a>, bei jedem Push und täglich automatisch geprüft und ausgerollt. Stand: __STAND__, Commit <a href="https://github.com/franzctl/franzctl.github.io/commit/__COMMIT__">__COMMIT_KURZ__</a></p>
-    <p>Keine Cookies, kein Tracking, keine Schriften oder Skripte von Dritten. · <a href="datenschutz.html">Datenschutz</a></p>
+  <footer class="fuss">
+    <p>Diese Seite ist selbst gebaut: statisches HTML und CSS, bei jedem Push und täglich per GitHub Actions geprüft und ausgerollt, die Projektliste erzeugt ein Python-Skript aus meinen Repos. <a href="https://github.com/franzctl/franzctl.github.io">Quelltext ansehen</a></p>
+    <p>Stand: __STAND__, Commit <a href="https://github.com/franzctl/franzctl.github.io/commit/__COMMIT__">__COMMIT_KURZ__</a>. Keine Cookies, kein Tracking, keine Inhalte von Dritten. <a href="datenschutz.html">Datenschutz</a></p>
   </footer>
 </body>
 </html>
