@@ -74,6 +74,8 @@ h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
 }
 .knopf:hover { background: var(--accent); color: var(--bg); }
 
+.projekte { list-style: none; padding: 0; margin: 0; }
+
 .projekt {
   background: var(--card);
   border: 1px solid var(--line);
@@ -82,7 +84,21 @@ h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
   margin-bottom: 1rem;
 }
 .projekt p { margin: 0 0 .5rem; }
-.tags { color: var(--muted); font-size: .9rem; }
+.projekt-kopf {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .25rem 1rem;
+}
+.status {
+  font-size: .8rem;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: .05rem .6rem;
+}
+.technik { color: var(--muted); font-size: .9rem; }
 
 ul { padding-left: 1.2rem; }
 li { margin-bottom: .4rem; }

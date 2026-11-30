@@ -5,6 +5,8 @@ Aufruf:  python3 scripts/projekte.py projekte.json _site/index.html franzctl
 
 - Einträge aus projekte.json werden verlinkt, sobald es ein Repo mit dem Namen unter "repo" gibt.
   Gibt es das Repo noch nicht, zeigt die Seite den Status aus "status" ("folgt" oder "arbeit").
+- Einträge mit "ausblenden": true erscheinen nicht auf der Seite, und ihr Repo wird auch
+  nicht automatisch ergänzt.
 - Öffentliche Repos ohne Eintrag kommen automatisch dazu, mit ihrer Beschreibung von GitHub.
 - Forks, archivierte Repos und das Profil-Repo werden übersprungen.
 
@@ -83,6 +85,9 @@ def main():
     eintraege = []
     for p in gepflegt:
         repo = repos.pop(p.get("repo", ""), None)
+        if p.get("ausblenden"):
+            print(f"{'versteckt':<11} {p['titel']}")
+            continue
         if repo:
             status, url = "online", repo["html_url"]
         else:
