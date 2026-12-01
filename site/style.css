@@ -62,7 +62,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* Kopf */
 .kopf {
   display: grid;
-  grid-template-columns: 13rem 1fr;
+  grid-template-columns: 1fr 13rem;
   gap: 3rem;
   padding-top: 4.5rem;
   padding-bottom: 4rem;
@@ -74,6 +74,7 @@ a:hover { text-decoration-thickness: 2px; }
   object-fit: cover;
   border-radius: 4px;
   background: var(--linie);
+  order: 2;
 }
 
 h1 {
@@ -224,7 +225,7 @@ h3 a:hover { color: var(--petrol); }
 /* Tablet und Handy */
 @media (max-width: 52rem) {
   .kopf { grid-template-columns: 1fr; gap: 1.75rem; padding-top: 2.5rem; padding-bottom: 2.5rem; }
-  .foto { width: 8rem; height: 8rem; }
+  .foto { width: 8rem; height: 8rem; order: 0; }
   .abschnitt { grid-template-columns: 1fr; gap: 1.25rem; padding-top: 2.25rem; padding-bottom: 2.25rem; }
 }
 
