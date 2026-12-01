@@ -8,14 +8,24 @@
   {
     "repo": "matebook-e-2022-kernel",
     "titel": "Linux auf dem Huawei MateBook E 2022",
-    "text": "Unter neueren Kerneln blieb der Bildschirm des Tablets schwarz. Ich habe den Fehler im Intel-Grafiktreiber eingegrenzt, den letzten funktionierenden Kernel 6.1.4 selbst gebaut, als RPM paketiert und den Build per GitHub Actions reproduzierbar gemacht. Entstanden ist das für einen Mitumschüler.",
-    "technik": "Fedora, Kernel-Build, i915, RPM, GitHub Actions"
+    "text": "Unter neueren Kerneln blieb der Bildschirm des Tablets schwarz. Ich habe den Fehler im Intel-Grafiktreiber eingegrenzt, den letzten funktionierenden Kernel 6.1.4 selbst gebaut und als RPM für Fedora paketiert. Heute baut GitHub Actions ihn aus dem Quellcode von kernel.org, prüft vorher dessen Signatur und hängt das RPM mit Prüfsummen ans Release. Entstanden ist das für einen Mitumschüler.",
+    "technik": "Fedora, Kernel-Build, i915, RPM, GPG, GitHub Actions"
   },
   {
     "repo": "it-rechner",
     "titel": "IT-Rechner",
-    "text": "Mein erstes Programmierprojekt: eine Java-Anwendung mit Android-App für Subnetting, Umrechnungen und ein Nachschlagewerk zu Adressbereichen, Ports und VLANs. Als Schulprojekt entstanden und seitdem weiterentwickelt, mit JUnit-Tests und automatischen Releases.",
-    "technik": "Java, Android, JUnit, GitHub Actions"
+    "text": "Mein erstes Programmierprojekt: eine Java-Anwendung mit Android-App für Subnetting, Umrechnungen und ein Nachschlagewerk zu Adressbereichen, Ports und VLANs, mit hellem und dunklem Design. Als Schulprojekt entstanden und seitdem weiterentwickelt. Jedes Release baut GitHub Actions automatisch für Linux (deb und rpm), Windows, macOS und Android, nachdem die JUnit-Tests durchgelaufen sind.",
+    "technik": "Java, Swing, Android, JUnit, Gradle, GitHub Actions",
+    "link": {
+      "url": "https://github.com/franzctl/it-rechner/releases/latest",
+      "text": "Aktuelle Version herunterladen"
+    },
+    "bild": {
+      "datei": "bilder/it-rechner.webp",
+      "alt": "Der IT-Rechner unter Linux mit geöffnetem Subnetting-Rechner",
+      "breite": 900,
+      "hoehe": 757
+    }
   },
   {
     "repo": "franzctl.github.io",

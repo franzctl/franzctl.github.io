@@ -195,6 +195,16 @@ h3 a:hover { color: var(--petrol); }
 
 .projekt-text p { margin: 0 0 .5rem; }
 .technik { color: var(--grau); font-size: .95rem; }
+.projekt-link { font-weight: 600; }
+.projekt-bild {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  height: auto;
+  margin-top: .75rem;
+  border: 1px solid var(--linie);
+  border-radius: 3px;
+}
 
 /* Werkzeuge */
 .werkzeuge { margin: 0; }

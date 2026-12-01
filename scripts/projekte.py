@@ -9,6 +9,8 @@ Aufruf:  python3 scripts/projekte.py projekte.json _site/index.html franzctl
   nicht automatisch ergänzt.
 - Öffentliche Repos ohne Eintrag kommen automatisch dazu, mit ihrer Beschreibung von GitHub.
 - Forks, archivierte Repos und das Profil-Repo werden übersprungen.
+- Optional pro Eintrag: "bild" (Datei unter site/, mit "alt", "breite", "hoehe") und
+  "link" (zusätzlicher Link mit "url" und "text", zum Beispiel zum Download).
 
 Zum Testen ohne Netz liest das Skript die Repo-Liste aus der Datei in REPOS_JSON.
 Ist die GitHub-API nicht erreichbar, bricht es ab, damit keine halbe Liste live geht.
@@ -49,7 +51,7 @@ def repos_holen(benutzer):
         sys.exit(f"GitHub-API nicht erreichbar: {fehler}")
 
 
-def eintrag_html(titel, url, status, text, technik):
+def eintrag_html(titel, url, status, text, technik, bild=None, link=None):
     e = html.escape
     titel_html = f'<a href="{e(url)}">{e(titel)}</a>' if url else e(titel)
     zeilen = [
@@ -64,7 +66,15 @@ def eintrag_html(titel, url, status, text, technik):
         zeilen.append(f"          <p>{e(text)}</p>")
     if technik:
         zeilen.append(f'          <p class="technik">{e(technik)}</p>')
-    zeilen += ["        </div>", "      </li>"]
+    if link:
+        zeilen.append(f'          <p class="projekt-link"><a href="{e(link["url"])}">{e(link["text"])}</a></p>')
+    zeilen.append("        </div>")
+    if bild:
+        zeilen.append(
+            f'        <img class="projekt-bild" src="{e(bild["datei"])}" alt="{e(bild["alt"])}"'
+            f' width="{int(bild["breite"])}" height="{int(bild["hoehe"])}" loading="lazy">'
+        )
+    zeilen.append("      </li>")
     return "\n".join(zeilen)
 
 
@@ -92,7 +102,11 @@ def main():
             status, url = "online", repo["html_url"]
         else:
             status, url = p.get("status", "folgt"), None
-        eintraege.append(eintrag_html(p["titel"], url, status, p.get("text", ""), p.get("technik", "")))
+        bild = p.get("bild")
+        if bild and not os.path.isfile(os.path.join(os.path.dirname(datei_html), bild["datei"])):
+            sys.exit(f"Bild {bild['datei']} für {p['titel']} fehlt")
+        eintraege.append(eintrag_html(p["titel"], url, status, p.get("text", ""), p.get("technik", ""),
+                                      bild, p.get("link")))
         print(f"{STATUS_TEXT[status]:<11} {p['titel']}")
 
     # Neue Repos ohne Eintrag in projekte.json, das zuletzt geänderte zuerst
