@@ -236,3 +236,4 @@ h3 a:hover { color: var(--petrol); }
   .wege { flex-direction: column; }
   .weg { text-align: center; }
 }
+.inhalt a { overflow-wrap: anywhere; }
